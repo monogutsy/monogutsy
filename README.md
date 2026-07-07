@@ -17,7 +17,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey+there%2C+welcome+to+my+profile+%F0%9F%91%8B;Building+projects+that+solve+problems+%F0%9F%9A%80;Open+Source+Enthusiast+%F0%9F%8C%9F;Learning+something+new+every+day+%F0%9F%93%88;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hey+there+welcome+to+my+profile+;Building+projects+that+solve+problems+;Learning+something+new+every+day+;)](https://git.io/typing-svg)
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61578334532688)
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/863267445228568576)
@@ -26,7 +26,7 @@
 
 </div>
 
-## 🖥️ About Me
+## About Me
 
 ```javascript
 const developer = {
@@ -36,11 +36,10 @@ const developer = {
 };
 ```
 
-- 🔭 I'm currently working on **full-stack projects**
-- 🌱 I'm currently learning **new frameworks**
-- 👯 I'm looking to collaborate on **open source projects**
-- 💬 Ask me about **JavaScript, Python, C#, web development, or APIs**
-- ⚡ Fun fact: **I think in loops and dream in functions**
+- I'm currently working on **full-stack projects**
+- I'm currently learning **new frameworks**
+- I'm looking to collaborate on **open source projects**
+- Ask me about **JavaScript, Python, C#, web development, or APIs**
 
 **Languages**
 
@@ -109,7 +108,5 @@ const developer = {
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-%23181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/monogutsy)
 
 ![Wave](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
-
-<sub>⭐ Star this profile if you found it inspiring! Made with ❤️</sub>
 
 </div>
